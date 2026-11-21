@@ -69,3 +69,10 @@ html { -webkit-text-size-adjust: 100%; }
 
 .controls .status, .study-summary { min-width: 0; overflow-wrap: anywhere; }
 .math { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; }
+
+/* Vista opcional compacta o completa en la biblioteca. */
+.card-view-toolbar { display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.card-view-toolbar button { min-height:40px; }
+.compact-cards .mini .text { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden; }
+.compact-cards .mini img { height:74px; width:100%; object-fit:contain; }
+#selected-count { margin:12px 0 0; }
